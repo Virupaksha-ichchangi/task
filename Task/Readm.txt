@@ -1,1 +1,2 @@
 this is add program
+it is a simple non static one
